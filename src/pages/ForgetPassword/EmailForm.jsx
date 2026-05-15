@@ -19,7 +19,7 @@ const EmailForm = ({ setIsValid }) => {
   };
 
   return (
-    <div className="bg-white rounded-2xl shadow-xl p-8 border border-red-100">
+    <div className="bg-white rounded-2xl shadow-xl p-8 border border-orange-100">
       <div className="text-center mb-8">
         <h2 className="text-2xl font-bold text-gray-800">Forgot Password?</h2>
         <p className="text-gray-600 mt-2">
@@ -37,14 +37,14 @@ const EmailForm = ({ setIsValid }) => {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="Enter your email"
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500"
+            className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all duration-200 outline-none hover:border-gray-300"
           />
         </div>
 
         <button
           onClick={handleSubmit}
           disabled={isLoading}
-          className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-lg"
+          className="w-full bg-orange-600 hover:bg-orange-700 text-white font-semibold py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {isLoading ? "Sending..." : "Send OTP Code"}
         </button>
@@ -58,7 +58,7 @@ const EmailForm = ({ setIsValid }) => {
         <div className="text-center">
           <Link
             to="/consumer?mode=login"
-            className="text-sm text-gray-600 hover:text-red-600 hover:underline"
+            className="text-sm text-gray-600 hover:text-orange-600 hover:underline transition-colors duration-200"
           >
             ← Back to Login
           </Link>

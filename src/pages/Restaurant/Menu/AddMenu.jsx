@@ -191,13 +191,13 @@ const AddMenu = () => {
 							{restaurantIsLoading ? (
 								<select
 									id="venue_id"
-									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 									{...register("venue_id")}
 								></select>
 							) : (
 								<select
 									id="venue_id"
-									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 									{...register("venue_id")}
 								>
 									<option value="">Select restaurant</option>
@@ -223,7 +223,7 @@ const AddMenu = () => {
 									id="item_name"
 									type="text"
 									placeholder="e.g., Margherita Pizza"
-									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 									{...register("item_name", {
 										required: "Item name is required",
 									})}
@@ -246,7 +246,7 @@ const AddMenu = () => {
 									id="description"
 									rows="3"
 									placeholder="Brief description of the item..."
-									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 									{...register("description")}
 								/>
 							</div>
@@ -265,7 +265,7 @@ const AddMenu = () => {
 										step="0.01"
 										min="0"
 										placeholder="0.00"
-										className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+										className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 										{...register("price", {
 											required: "Price is required",
 											min: {
@@ -294,7 +294,7 @@ const AddMenu = () => {
 										type="number"
 										min="1"
 										placeholder="20"
-										className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+										className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 										{...register("preparation_time", { valueAsNumber: true })}
 									/>
 								</div>
@@ -320,7 +320,7 @@ const AddMenu = () => {
 									id="ingredients"
 									type="text"
 									placeholder="Flour, Tomato, Mozzarella, Basil (comma separated)"
-									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 									{...register("ingredients", {
 										required: "Ingredients are required",
 									})}
@@ -344,7 +344,7 @@ const AddMenu = () => {
 								</label>
 								<select
 									id="spice_level"
-									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 									{...register("spice_level", { valueAsNumber: true })}
 								>
 									<option value={0}>0 - No Spice</option>
@@ -360,7 +360,7 @@ const AddMenu = () => {
 								<input
 									id="availability"
 									type="checkbox"
-									className="h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded"
+									className="h-4 w-4 text-orange-600 focus:ring-orange-500 border-gray-300 rounded"
 									{...register("availability")}
 								/>
 								<label
@@ -390,7 +390,7 @@ const AddMenu = () => {
 								<select
 									name="category"
 									id="category"
-									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-red-500 focus:border-transparent"
+									className="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-transparent"
 									{...register("category", {
 										required: "Ingredients are required",
 									})}
@@ -437,7 +437,7 @@ const AddMenu = () => {
 						</CardContent>
 					</Card>
 				</div>
-				<Button className="bg-red-400 text-white py-2 px-4 rounded-md hover:bg-red-500 transition-colors duration-200">
+				<Button className="mt-4">
 					{id ? `Update` : `Add`} item
 				</Button>
 			</Card>
