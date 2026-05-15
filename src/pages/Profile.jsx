@@ -31,7 +31,7 @@ export default function RestaurantProfile() {
       <div className="mb-4">
         <button
           onClick={() => window.history.back()}
-          className="flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-red-500 transition-colors"
+          className="flex items-center gap-2 bg-orange-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-orange-700 transition-all duration-200 shadow-md hover:shadow-lg active:scale-[0.98]"
         >
           <ChevronLeft className="w-5 h-5" />
           Back
@@ -60,7 +60,7 @@ export default function RestaurantProfile() {
             </div>
             <button
               onClick={handleLogout}
-              className="bg-red-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-red-700 transition-colors"
+              className="bg-orange-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-orange-700 transition-all duration-200 shadow-md hover:shadow-lg active:scale-[0.98]"
             >
               Logout
             </button>
@@ -75,14 +75,14 @@ export default function RestaurantProfile() {
             {/* Cuisines */}
             {preferences.cuisines && preferences.cuisines.length > 0 && (
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <Utensils className="w-5 h-5 text-red-600" />
+                <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Utensils className="w-5 h-5 text-orange-600" />
                 </div>
                 <div className="flex-1">
                   <h3 className="font-semibold text-gray-900 mb-2">Favorite Cuisines</h3>
                   <div className="flex flex-wrap gap-2">
                     {preferences.cuisines.map(cuisine => (
-                      <span key={cuisine} className="px-3 py-1 bg-red-50 text-red-700 rounded-full text-sm">
+                      <span key={cuisine} className="px-3 py-1 bg-orange-50 text-orange-700 rounded-full text-sm">
                         {cuisine}
                       </span>
                     ))}
@@ -147,7 +147,7 @@ export default function RestaurantProfile() {
 
           <button
             onClick={() => setShowPreferencesModal(true)}
-            className="mt-8 w-full bg-red-600 text-white py-3 rounded-lg font-medium hover:bg-red-700 transition-colors flex items-center justify-center gap-2"
+            className="mt-8 w-full bg-orange-600 text-white py-3 rounded-lg font-medium hover:bg-orange-700 transition-all duration-200 flex items-center justify-center gap-2 shadow-md hover:shadow-lg active:scale-[0.98]"
           >
             Update Preferences
             <ChevronRight className="w-5 h-5" />

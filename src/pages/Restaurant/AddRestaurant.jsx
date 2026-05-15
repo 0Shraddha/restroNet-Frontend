@@ -452,7 +452,7 @@ const AddRestaurant = () => {
                 <button
                   type='button'
                   onClick={handleSearch}
-                  className="bg-red-500 text-white px-4 rounded"
+                  className="bg-orange-600 hover:bg-orange-700 text-white px-4 rounded-lg ml-2 transition-all duration-200 hover:shadow-md active:scale-[0.98]"
                 >
                   <Search />
                 </button>
@@ -509,7 +509,7 @@ const AddRestaurant = () => {
       <div className="flex justify-end">
         <Button
           type="submit"
-          className="w-full bg-red-400 text-white py-2 px-4 rounded-md hover:bg-red-500 transition-colors duration-200"
+          className="w-full"
         >
           {id ? "Update" : "Submit"} Restaurant
 
